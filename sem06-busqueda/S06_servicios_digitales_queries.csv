@@ -1,0 +1,33 @@
+﻿query_id,query,relevant_docs,num_relevant
+P01,me sale MAT-305 cuando intento inscribirme,U009;U002,2
+P02,el sistema no me deja llevar dos cursos que chocan a la misma hora,U003;U022,2
+P03,ya pagué pero todavía sigo con restricción,U047;U032;U046,3
+P04,PAY-409,U028;U030,2
+P05,mi tarjeta fue rechazada aunque tengo saldo,U031;U027,2
+P06,mi curso no aparece en la plataforma aunque ya estoy matriculado,U051;U070,2
+P07,LMS-403 al abrir un recurso,U053;U062,2
+P08,la tarea aparece pero no me deja subir el archivo después de la fecha,U055;U074,2
+P09,puedo entrar al correo por web pero la app del celular falla,U100;U088,2
+P10,recibo correos pero no mensajes de fuera de la universidad,U099;U083;U098,3
+P11,me llegó un correo urgente pidiendo mi clave,U092;U091,2
+P12,quiero un artículo y tengo DOI pero no encuentro el PDF,U109;U118;U108,3
+P13,fuera del campus no puedo abrir una base de datos suscrita,U102;U116,2
+P14,LIB-403,U103,1
+P15,el wifi dice conectado pero no puedo navegar,U130;U131;U150,3
+P16,la videollamada se congela aunque el speedtest marca buena velocidad,U136;U137;U138,3
+P17,NET-17 después de cambiar mi contraseña,U127;U140,2
+P18,internet funciona en mi celular pero no en mi laptop,U147;U150,2
+P19,alguien entró a mi cuenta desde un equipo que no reconozco,U152;U170;U172,3
+P20,SEC-429,U174;U159,2
+P21,me pide segundo factor pero el código nunca llega,U154;U153,2
+P22,cambié mi clave y ahora el wifi y otras apps dejaron de entrar,U199;U140;U193,3
+P23,AUTH-423,U182;U190,2
+P24,mi usuario sirve para correo pero no para el campus virtual,U180;U193,2
+P25,"no quiero cambiar mi contraseña, solo cerrar accesos abiertos en otros equipos",U172,1
+P26,el libro está prestado y quiero que me avisen cuando vuelva,U107;U104,2
+P27,la nota no aparece pero mis compañeros tampoco la ven,U058,1
+P28,mi pago aparece dos veces en el historial,U030;U048;U028,3
+P29,no puedo matricularme pero sí tengo vacantes y no hay choque,U004;U023;U022,3
+P30,tengo una URL interna que solo abre cuando estoy en la universidad,U135;U132,2
+P31,"el correo tiene espacio y la contraseña funciona, pero no llegan mensajes",U079;U098;U083,3
+P32,quiero entrar al repositorio de tesis pero el documento dice que todavía no es público,U123;U112;U111,3

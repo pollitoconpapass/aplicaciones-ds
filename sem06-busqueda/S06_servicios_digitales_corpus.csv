@@ -1,0 +1,201 @@
+﻿doc_id,title,text,category,source_type
+U001,No puedo inscribirme en un curso,"El sistema bloquea la inscripción cuando existen prerrequisitos pendientes, cruces de horario o falta de vacantes.",matricula,faq
+U002,Curso sin vacantes,"Cuando un curso alcanza su capacidad máxima, la matrícula queda deshabilitada hasta que se liberen cupos.",matricula,faq
+U003,Cruce de horarios,La plataforma impide registrar dos asignaturas cuyos horarios se superponen.,matricula,faq
+U004,Prerrequisito pendiente,"Si el estudiante no aprobó un prerrequisito obligatorio, no podrá matricularse en el curso dependiente.",matricula,politica
+U005,Retiro de asignatura,El retiro debe solicitarse dentro del periodo establecido en el calendario académico.,matricula,politica
+U006,Cambio de sección,El cambio de sección depende de disponibilidad y puede requerir autorización académica.,matricula,procedimiento
+U007,Matrícula extemporánea,Las solicitudes fuera de fecha se evalúan de acuerdo con las reglas de matrícula extemporánea.,matricula,politica
+U008,Error MAT-201,El código MAT-201 indica que existe una restricción académica activa sobre la matrícula.,matricula,error
+U009,Error MAT-305,El código MAT-305 se presenta cuando no existen vacantes disponibles en la sección seleccionada.,matricula,error
+U010,Matrícula completada,Una matrícula confirmada aparece con estado registrado y genera el horario correspondiente.,matricula,informativo
+U011,Horario no actualizado,"Después de una modificación, el horario puede tardar algunos minutos en reflejar el cambio.",matricula,faq
+U012,Asignatura duplicada,No es posible registrar dos veces la misma asignatura en un mismo periodo académico.,matricula,politica
+U013,Reserva de vacante,Algunas asignaturas pueden reservar cupos para determinados programas o niveles.,matricula,informativo
+U014,Cambio de plan de estudios,"Un cambio de plan puede modificar equivalencias, prerrequisitos y asignaturas disponibles.",matricula,informativo
+U015,Equivalencia de cursos,Las equivalencias permiten reconocer asignaturas cursadas bajo planes anteriores.,matricula,procedimiento
+U016,Matrícula por créditos,El límite de créditos depende de la condición académica y de las reglas del programa.,matricula,politica
+U017,Sobrecarga académica,Una solicitud de créditos adicionales puede requerir aprobación de la dirección académica.,matricula,procedimiento
+U018,Curso habilitado tarde,Una asignatura recién habilitada puede aparecer después de una actualización del sistema.,matricula,faq
+U019,Sección cerrada,Una sección cerrada no acepta nuevas matrículas aunque todavía aparezca en el buscador.,matricula,faq
+U020,Retiro total del periodo,El retiro total cancela todas las asignaturas del periodo y está sujeto a las fechas establecidas.,matricula,politica
+U021,No aparece un curso obligatorio,"Un curso puede no mostrarse si pertenece a otro plan, nivel o ciclo académico.",matricula,soporte
+U022,Validación de matrícula,"Antes de confirmar, la plataforma valida vacantes, requisitos, créditos y conflictos de horario.",matricula,informativo
+U023,Matrícula con deuda,Algunas restricciones financieras pueden impedir completar el proceso de matrícula.,matricula,politica
+U024,Confirmación de sección,"El estudiante debe verificar código de sección, docente y horario antes de confirmar.",matricula,guia
+U025,Lista de espera,"Cuando una sección está llena, algunas facultades habilitan listas de espera para reasignar vacantes.",matricula,informativo
+U026,Pago no registrado,Un pago puede tardar en reflejarse si la entidad financiera aún no confirma la transacción.,pagos,faq
+U027,Error PAY-102,El código PAY-102 indica que la operación fue rechazada por el medio de pago.,pagos,error
+U028,Error PAY-409,El código PAY-409 aparece cuando una transacción ya fue procesada y se intenta registrar nuevamente.,pagos,error
+U029,Boleta de pago,"La boleta muestra conceptos, vencimientos y montos pendientes del periodo.",pagos,informativo
+U030,Pago duplicado,"Si se detectan dos cargos por la misma operación, se debe solicitar la revisión de la transacción.",pagos,soporte
+U031,Pago con tarjeta rechazado,"El rechazo puede deberse al banco emisor, límites de compra o validaciones de seguridad.",pagos,soporte
+U032,Pago pendiente de confirmación,Una transacción pendiente aún no ha sido conciliada con la entidad financiera.,pagos,informativo
+U033,Fecha de vencimiento,Los pagos realizados después del vencimiento pueden generar restricciones o recargos según política.,pagos,politica
+U034,Fraccionamiento,Algunos conceptos pueden dividirse en cuotas si el plan de pagos lo permite.,pagos,informativo
+U035,Comprobante electrónico,Después de la confirmación del pago se genera el comprobante correspondiente.,pagos,informativo
+U036,No puedo descargar mi comprobante,"Si el comprobante no aparece, verifique que el pago figure como confirmado.",pagos,soporte
+U037,Deuda inexistente,Un saldo mostrado por error debe ser revisado antes de realizar un nuevo pago.,pagos,soporte
+U038,Devolución de pago,"Las devoluciones requieren validación del concepto, monto y medio utilizado.",pagos,procedimiento
+U039,Pago en ventanilla,Los pagos presenciales pueden tardar más en sincronizarse con la plataforma.,pagos,informativo
+U040,Pago por banca móvil,La confirmación depende de la integración entre el banco y el sistema universitario.,pagos,informativo
+U041,Restricción por deuda,Una deuda vencida puede bloquear algunos servicios administrativos.,pagos,politica
+U042,Saldo a favor,Un saldo a favor puede aplicarse a obligaciones futuras según las reglas financieras.,pagos,informativo
+U043,Concepto de matrícula,El concepto de matrícula debe encontrarse habilitado antes de iniciar el proceso de pago.,pagos,faq
+U044,Monto incorrecto,"Si el monto no corresponde al concepto esperado, no complete la operación y solicite revisión.",pagos,soporte
+U045,Comisión bancaria,Algunos canales externos pueden aplicar cargos adicionales independientes de la universidad.,pagos,informativo
+U046,Conciliación de pagos,La conciliación compara la información del banco con los registros internos.,pagos,informativo
+U047,Pago realizado pero sigo bloqueado,Una restricción puede mantenerse hasta que el pago sea confirmado y conciliado.,pagos,soporte
+U048,Historial de pagos,"El historial permite revisar fecha, monto, concepto y estado de cada transacción.",pagos,informativo
+U049,Anulación de comprobante,La anulación se realiza únicamente bajo condiciones administrativas justificadas.,pagos,procedimiento
+U050,Pago anticipado,El sistema puede permitir pagos antes del vencimiento si el concepto ya fue generado.,pagos,informativo
+U051,No aparece mi curso en el aula virtual,El curso puede tardar en sincronizarse después de la matrícula o cambio de sección.,campus_virtual,soporte
+U052,Curso equivocado en el aula virtual,Una sección incorrecta puede permanecer visible mientras se completa la sincronización académica.,campus_virtual,soporte
+U053,Error LMS-403,El código LMS-403 indica que el usuario no tiene autorización para acceder al recurso solicitado.,campus_virtual,error
+U054,Error LMS-500,El código LMS-500 indica un error interno temporal del servicio de aula virtual.,campus_virtual,error
+U055,No puedo entregar una tarea,La entrega puede estar bloqueada si venció el plazo o si la actividad no está habilitada.,campus_virtual,faq
+U056,Archivo de tarea demasiado grande,La plataforma rechaza archivos que exceden el límite configurado por la actividad.,campus_virtual,faq
+U057,Tarea enviada correctamente,"Una entrega exitosa muestra fecha, hora y estado de recepción.",campus_virtual,informativo
+U058,Calificación no visible,La nota puede permanecer oculta hasta que el docente publique los resultados.,campus_virtual,faq
+U059,Foro cerrado,Un foro puede bloquear nuevas publicaciones cuando finaliza su periodo de participación.,campus_virtual,informativo
+U060,Video de clase no carga,"Problemas de red, navegador o disponibilidad del servidor pueden impedir reproducir un video.",campus_virtual,soporte
+U061,Enlace de videoconferencia vencido,Algunas sesiones utilizan enlaces válidos únicamente durante un periodo específico.,campus_virtual,faq
+U062,Material no disponible,Un recurso puede estar oculto hasta que se cumpla una fecha o condición de acceso.,campus_virtual,faq
+U063,Notificaciones del aula,Las notificaciones pueden configurarse por actividad y canal.,campus_virtual,guia
+U064,Descargar material,Los recursos descargables dependen de los permisos definidos por el docente.,campus_virtual,informativo
+U065,Cuestionario cerrado,Una evaluación deja de aceptar respuestas después del cierre configurado.,campus_virtual,politica
+U066,Intento de cuestionario,El número de intentos disponibles depende de la configuración de la actividad.,campus_virtual,informativo
+U067,Navegador incompatible,Algunas funciones pueden fallar en navegadores antiguos o con extensiones que bloquean scripts.,campus_virtual,soporte
+U068,Sesión expirada,Una sesión inactiva durante demasiado tiempo puede cerrarse por seguridad.,campus_virtual,seguridad
+U069,Curso archivado,Los cursos de periodos anteriores pueden quedar disponibles en modo de consulta.,campus_virtual,informativo
+U070,Sincronización de matrícula,La plataforma recibe periódicamente información de cursos y secciones desde el sistema académico.,campus_virtual,informativo
+U071,No puedo abrir un PDF,"Verifique permisos del recurso, conexión y compatibilidad del navegador.",campus_virtual,soporte
+U072,Actividad oculta,Una actividad puede existir pero permanecer invisible para estudiantes hasta ser publicada.,campus_virtual,informativo
+U073,Retroalimentación docente,Los comentarios pueden aparecer junto con la calificación una vez publicados.,campus_virtual,informativo
+U074,Entrega fuera de plazo,Una tarea tardía puede ser rechazada o marcada según la configuración definida por el docente.,campus_virtual,politica
+U075,Grupo incorrecto,La asignación a un grupo equivocado puede limitar el acceso a actividades específicas.,campus_virtual,soporte
+U076,No puedo iniciar sesión en el correo,"Verifique usuario, contraseña y estado de la cuenta institucional.",correo,soporte
+U077,Error MAIL-401,El código MAIL-401 indica que las credenciales proporcionadas no fueron aceptadas.,correo,error
+U078,Buzón lleno,"Cuando el buzón alcanza su cuota, puede dejar de recibir nuevos mensajes.",correo,soporte
+U079,Correo no recibido,"Revise spam, reglas automáticas, espacio disponible y dirección del remitente.",correo,soporte
+U080,Correo enviado no llega,El mensaje puede ser rechazado por el servidor destino o permanecer en cola temporalmente.,correo,soporte
+U081,Restablecer contraseña,El cambio de contraseña institucional puede requerir volver a autenticar dispositivos.,correo,guia
+U082,Firma institucional,La firma debe seguir el formato recomendado por la institución.,correo,guia
+U083,Filtro de spam,Mensajes sospechosos pueden ser enviados automáticamente a la carpeta de spam.,correo,informativo
+U084,Reenvío automático,El reenvío puede estar restringido por políticas de seguridad.,correo,politica
+U085,Adjunto bloqueado,Algunos tipos de archivo son bloqueados por razones de seguridad.,correo,seguridad
+U086,Límite de tamaño de adjuntos,Archivos grandes pueden superar el tamaño permitido por el servicio.,correo,faq
+U087,Cuenta deshabilitada,"Una cuenta puede deshabilitarse por inactividad, egreso o incidentes de seguridad.",correo,politica
+U088,Configuración en celular,El correo institucional puede configurarse en aplicaciones compatibles usando autenticación moderna.,correo,guia
+U089,Autenticación de dos pasos,La verificación adicional protege la cuenta aunque una contraseña sea comprometida.,correo,seguridad
+U090,Código de verificación no llega,Revise el método registrado y la conectividad del dispositivo.,correo,soporte
+U091,Correo sospechoso,No abra enlaces ni adjuntos de mensajes que soliciten credenciales de manera inusual.,correo,seguridad
+U092,Phishing,Un ataque de phishing intenta obtener información confidencial mediante mensajes falsos.,correo,seguridad
+U093,Contactos no sincronizan,La sincronización de contactos depende de permisos y configuración de la cuenta.,correo,soporte
+U094,Calendario no sincroniza,Eventos pueden tardar en aparecer si la aplicación no ha actualizado la cuenta.,correo,soporte
+U095,Mensaje rebotado,Un rebote informa que el servidor no pudo entregar el correo al destinatario.,correo,informativo
+U096,Alias institucional,Un alias permite recibir mensajes en una dirección adicional asociada a la misma cuenta.,correo,informativo
+U097,Correo eliminado,Los mensajes eliminados pueden permanecer temporalmente en la papelera antes de borrarse.,correo,informativo
+U098,Reglas de bandeja,Las reglas permiten clasificar automáticamente mensajes entrantes.,correo,guia
+U099,No recibo mensajes externos,"Revise filtros, reglas y políticas que puedan bloquear remitentes externos.",correo,soporte
+U100,Correo funciona en web pero no en app,"Si el acceso web funciona, revise configuración y autenticación de la aplicación.",correo,soporte
+U101,No encuentro un libro electrónico,"El recurso puede estar en otra base de datos o requerir búsqueda por título, autor o ISBN.",biblioteca,guia
+U102,Acceso remoto a bases de datos,El acceso desde fuera del campus puede requerir autenticación institucional.,biblioteca,informativo
+U103,Error LIB-403,El código LIB-403 indica que el usuario no tiene permisos para acceder al recurso digital.,biblioteca,error
+U104,Libro prestado,Un ejemplar físico no estará disponible hasta que sea devuelto o renovado.,biblioteca,informativo
+U105,Renovación de préstamo,La renovación depende de que el ejemplar no tenga reservas pendientes.,biblioteca,politica
+U106,Multa por retraso,Las devoluciones fuera de fecha pueden generar restricciones según la política vigente.,biblioteca,politica
+U107,Reserva de libro,Una reserva coloca al usuario en espera cuando el ejemplar está prestado.,biblioteca,informativo
+U108,Artículo científico no abre,El acceso puede depender de la suscripción institucional o de la red desde la que se consulta.,biblioteca,soporte
+U109,Buscar por DOI,El DOI permite localizar de forma precisa un artículo académico cuando está disponible.,biblioteca,guia
+U110,Buscar por ISBN,El ISBN ayuda a identificar una edición específica de un libro.,biblioteca,guia
+U111,Repositorio institucional,"El repositorio contiene tesis, artículos y otros documentos producidos por la institución.",biblioteca,informativo
+U112,Tesis no disponible,Algunos trabajos pueden tener periodos de embargo o restricciones de acceso.,biblioteca,politica
+U113,Descarga limitada,Algunos proveedores limitan el número de páginas o descargas permitidas.,biblioteca,politica
+U114,Préstamo interbibliotecario,Permite solicitar materiales disponibles en otras instituciones asociadas.,biblioteca,informativo
+U115,Base de datos fuera de servicio,Un proveedor externo puede presentar interrupciones temporales.,biblioteca,soporte
+U116,Acceso por VPN,Algunos recursos reconocen el acceso institucional mediante red o VPN autorizada.,biblioteca,guia
+U117,Gestor bibliográfico,Herramientas de referencias permiten organizar citas y bibliografías.,biblioteca,informativo
+U118,Texto completo no disponible,Un registro bibliográfico puede existir sin que la institución tenga acceso al texto completo.,biblioteca,informativo
+U119,Revista depredadora,"Antes de enviar un artículo, verifique indexación, comité editorial y transparencia del proceso.",biblioteca,guia
+U120,Catálogo físico,"El catálogo indica ubicación, disponibilidad y clasificación de ejemplares.",biblioteca,informativo
+U121,Préstamo vencido,Un préstamo vencido debe regularizarse antes de realizar nuevas operaciones.,biblioteca,politica
+U122,No puedo reservar,La reserva puede estar deshabilitada si existen restricciones activas en la cuenta.,biblioteca,soporte
+U123,Documento con embargo,Un embargo restringe temporalmente el acceso público a un documento.,biblioteca,informativo
+U124,Descargar cita,Muchos catálogos permiten exportar referencias en formatos bibliográficos.,biblioteca,guia
+U125,Búsqueda avanzada,"Los filtros por autor, fecha, tema y tipo de recurso ayudan a reducir resultados.",biblioteca,guia
+U126,WiFi del campus no conecta,"Verifique credenciales, red seleccionada y configuración de seguridad del dispositivo.",red,soporte
+U127,Error NET-17,El código NET-17 indica que el dispositivo no completó la autenticación en la red inalámbrica.,red,error
+U128,Señal débil en aula,"La cobertura puede variar por distancia, obstáculos y cantidad de usuarios conectados.",red,soporte
+U129,Internet lento en hora punta,La congestión puede reducir el ancho de banda disponible cuando muchos usuarios se conectan simultáneamente.,red,informativo
+U130,Conectado sin internet,El dispositivo puede estar asociado al WiFi sin haber completado autenticación o sin salida a internet.,red,soporte
+U131,Portal cautivo no aparece,Abra una página no cifrada o desconecte y reconecte para forzar la pantalla de autenticación.,red,guia
+U132,VPN institucional,La VPN permite acceder de forma segura a determinados recursos internos desde fuera del campus.,red,informativo
+U133,VPN no conecta,"Revise credenciales, cliente actualizado y disponibilidad del servicio.",red,soporte
+U134,DNS institucional,Los servidores DNS traducen nombres de dominio a direcciones de red.,red,informativo
+U135,No abre una página interna,El recurso puede requerir VPN o conexión desde la red institucional.,red,soporte
+U136,Videollamada se corta,"Pérdida de paquetes, congestión o señal inalámbrica débil pueden afectar audio y video.",red,soporte
+U137,Latencia alta,Una conexión puede tener buena velocidad y aun presentar retrasos elevados.,red,informativo
+U138,Pérdida de paquetes,La pérdida de paquetes produce interrupciones en aplicaciones en tiempo real.,red,informativo
+U139,Red cableada,Una conexión Ethernet puede ofrecer mayor estabilidad que WiFi en algunos espacios.,red,informativo
+U140,Cambio de contraseña y WiFi,"Después de cambiar la contraseña institucional, puede ser necesario eliminar la red guardada y volver a conectarse.",red,guia
+U141,Certificado de red,La autenticación empresarial puede requerir aceptar o validar un certificado.,red,seguridad
+U142,Dispositivo bloqueado,Un equipo puede ser bloqueado temporalmente si genera tráfico anómalo.,red,seguridad
+U143,Dirección IP duplicada,Un conflicto de direcciones puede impedir una conexión estable.,red,soporte
+U144,Acceso de invitados,Las redes para visitantes pueden tener restricciones diferentes a las redes institucionales.,red,informativo
+U145,Cobertura exterior,La cobertura inalámbrica fuera de edificios puede ser más limitada.,red,informativo
+U146,Descargas lentas,"La velocidad puede estar limitada por congestión, servidor remoto o calidad de señal.",red,soporte
+U147,Red funciona en celular pero no laptop,"Si otro dispositivo se conecta, revise configuración local del equipo con problemas.",red,soporte
+U148,Proxy,Algunos servicios internos pueden usar configuración específica de proxy.,red,informativo
+U149,Bloqueo de puertos,Ciertos puertos pueden estar restringidos por políticas de seguridad de red.,red,seguridad
+U150,Diagnóstico de red,"Pruebe conectividad, DNS, gateway y latencia antes de cambiar configuraciones.",red,guia
+U151,Contraseña comprometida,Cambie la contraseña inmediatamente y cierre sesiones activas si sospecha acceso no autorizado.,seguridad,seguridad
+U152,Intentos de acceso desconocidos,Revise el historial de inicio de sesión y active verificación adicional.,seguridad,seguridad
+U153,Autenticación multifactor,MFA añade una segunda prueba de identidad además de la contraseña.,seguridad,informativo
+U154,Código MFA no llega,"Verifique el método registrado, señal del teléfono y hora del dispositivo.",seguridad,soporte
+U155,Phishing institucional,Los mensajes fraudulentos suelen pedir credenciales o generar urgencia mediante enlaces falsos.,seguridad,seguridad
+U156,Enlace sospechoso,"Antes de abrir un enlace, revise dominio, remitente y contexto del mensaje.",seguridad,seguridad
+U157,Archivo malicioso,No ejecute adjuntos inesperados y repórtelos al equipo de seguridad.,seguridad,seguridad
+U158,Sesión abierta en equipo público,Cierre sesión y evite guardar contraseñas en computadoras compartidas.,seguridad,guia
+U159,Cuenta bloqueada,Múltiples intentos fallidos pueden activar un bloqueo temporal.,seguridad,seguridad
+U160,Desbloqueo de cuenta,"Después de validar identidad, soporte puede restablecer el acceso a una cuenta bloqueada.",seguridad,procedimiento
+U161,Cambio obligatorio de contraseña,Una política puede exigir actualización periódica o tras un incidente.,seguridad,politica
+U162,Contraseña reutilizada,Usar la misma contraseña en varios servicios aumenta el impacto de una filtración.,seguridad,seguridad
+U163,Gestor de contraseñas,Un gestor ayuda a crear y almacenar contraseñas únicas.,seguridad,guia
+U164,Dispositivo perdido,Reporte el equipo y revoque sesiones si contiene acceso a servicios institucionales.,seguridad,seguridad
+U165,Correo de restablecimiento falso,Un mensaje falso de recuperación puede intentar robar credenciales.,seguridad,seguridad
+U166,Aplicación solicita permisos excesivos,Revise si los permisos solicitados son necesarios para la función de la aplicación.,seguridad,seguridad
+U167,Actualizaciones de seguridad,Mantener sistema y navegador actualizados reduce exposición a vulnerabilidades conocidas.,seguridad,guia
+U168,Certificado inválido,No ignore advertencias de certificado si no puede verificar la identidad del sitio.,seguridad,seguridad
+U169,Datos personales,No comparta información sensible mediante canales no autorizados.,seguridad,politica
+U170,Acceso desde dispositivo nuevo,Un inicio desde un equipo desconocido puede generar una alerta de seguridad.,seguridad,informativo
+U171,Bloqueo por actividad sospechosa,El sistema puede restringir temporalmente una cuenta ante patrones anómalos.,seguridad,seguridad
+U172,Cerrar sesiones remotas,La opción de cerrar sesiones permite invalidar accesos abiertos en otros dispositivos.,seguridad,guia
+U173,Recuperación de cuenta,La recuperación requiere verificar identidad mediante los mecanismos registrados.,seguridad,procedimiento
+U174,Código SEC-429,El código SEC-429 indica demasiados intentos de autenticación en un intervalo corto.,seguridad,error
+U175,Reporte de incidente,"Un incidente debe reportarse con fecha, servicio afectado y evidencia disponible.",seguridad,procedimiento
+U176,Usuario institucional,El identificador institucional se utiliza para acceder a múltiples servicios universitarios.,credenciales,informativo
+U177,Contraseña olvidada,Utilice el portal de recuperación y los métodos de verificación registrados.,credenciales,guia
+U178,Cuenta nueva no activa,Una cuenta recién creada puede tardar en propagarse entre servicios.,credenciales,soporte
+U179,Cambio de contraseña,"Después del cambio, algunos servicios pueden solicitar autenticación nuevamente.",credenciales,informativo
+U180,Credenciales válidas en un servicio pero no otro,La sincronización entre plataformas puede tardar o existir una restricción específica.,credenciales,soporte
+U181,Error AUTH-401,El código AUTH-401 indica que la autenticación fue rechazada por credenciales no válidas.,credenciales,error
+U182,Error AUTH-423,El código AUTH-423 indica que la cuenta se encuentra bloqueada.,credenciales,error
+U183,Recuperación sin teléfono,"Si no tiene acceso al método registrado, debe realizar una validación alternativa de identidad.",credenciales,procedimiento
+U184,Actualizar número de teléfono,Los datos de recuperación deben mantenerse actualizados para recibir códigos de verificación.,credenciales,guia
+U185,Correo alternativo,Una dirección secundaria puede utilizarse como mecanismo de recuperación.,credenciales,informativo
+U186,Cuenta de egresado,El acceso a ciertos servicios puede cambiar después del egreso.,credenciales,politica
+U187,Cuenta de docente,Los permisos dependen del rol y de los sistemas asignados al usuario.,credenciales,informativo
+U188,Cuenta temporal,Las cuentas temporales pueden expirar automáticamente en una fecha definida.,credenciales,politica
+U189,Nombre de usuario incorrecto,"Verifique formato, dominio y caracteres antes de intentar nuevamente.",credenciales,soporte
+U190,Bloqueo temporal,Varios intentos incorrectos pueden bloquear la cuenta durante algunos minutos.,credenciales,seguridad
+U191,Sesión expirada,Una sesión puede cerrarse por inactividad y requerir autenticación nuevamente.,credenciales,seguridad
+U192,SSO,El inicio de sesión único permite utilizar una identidad institucional en varios servicios.,credenciales,informativo
+U193,Error de sincronización,Un cambio de credenciales puede tardar en propagarse a sistemas integrados.,credenciales,soporte
+U194,Cuenta duplicada,Dos registros asociados a una misma persona pueden generar conflictos de acceso.,credenciales,soporte
+U195,Rol incorrecto,Un usuario con rol equivocado puede no ver las funciones correspondientes.,credenciales,soporte
+U196,Identidad no validada,Algunos procesos requieren validar documentos o información personal antes de habilitar la cuenta.,credenciales,procedimiento
+U197,No recibo enlace de recuperación,"Revise correo alternativo, spam y que los datos registrados sean correctos.",credenciales,soporte
+U198,Restablecimiento exitoso,Una contraseña restablecida debe utilizarse en el siguiente inicio de sesión.,credenciales,informativo
+U199,Acceso después de cambiar clave,Puede ser necesario eliminar credenciales guardadas en aplicaciones o redes.,credenciales,guia
+U200,Credencial caducada,Una contraseña expirada debe actualizarse antes de continuar usando servicios.,credenciales,politica
